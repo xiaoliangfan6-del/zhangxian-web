@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>漳县 - 千年盐都 康养胜地</title>
+  <!-- 引入Tailwind（CDN版，方便直接运行） -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome图标 -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <!-- 导航栏 -->
+  <header class="bg-white shadow-sm sticky top-0 z-10">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-green-700">
+        <i class="fa fa-map-marker mr-2"></i>定西漳县
+      </h1>
+      <!-- 移动端菜单按钮 -->
+      <button id="menuBtn" class="md:hidden text-gray-600">
+        <i class="fa fa-bars text-lg"></i>
+      </button>
+      <!-- 导航链接（桌面版） -->
+      <nav class="hidden md:flex space-x-5">
+        <a href="#intro" class="hover:text-green-700">概况</a>
+        <a href="#scenic" class="hover:text-green-700">景点</a>
+        <a href="#food" class="hover:text-green-700">美食</a>
+        <a href="#feature" class="hover:text-green-700">特色</a>
+      </nav>
+    </div>
+    <!-- 移动端菜单（展开后） -->
+    <div id="mobileMenu" class="md:hidden hidden mt-2 pb-3">
+      <div class="flex flex-col space-y-2 px-4">
+        <a href="#intro" class="py-2 hover:bg-green-50">概况</a>
+        <a href="#scenic" class="py-2 hover:bg-green-50">景点</a>
+        <a href="#food" class="py-2 hover:bg-green-50">美食</a>
+        <a href="#feature" class="py-2 hover:bg-green-50">特色</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 英雄横幅（突出漳县） -->
+  <section class="relative h-64 md:h-80">
+    <img src="https://picsum.photos/id/1020/1600/900" alt="漳县风光" class="w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/30 flex items-center justify-center text-white text-2xl md:text-4xl font-bold">
+      千年盐都 · 康养漳县
+    </div>
+  </section>
+
+  <!-- 核心内容区 -->
+  <main class="container mx-auto px-4 py-8 space-y-12">
+    <!-- 1. 概况 -->
+    <section id="intro">
+      <h2 class="text-2xl font-bold mb-4 text-green-700">漳县概况</h2>
+      <p class="text-gray-700 leading-relaxed">
+        漳县位于甘肃省定西市南部，地处西秦岭北麓，历史可追溯至秦代（设“盐川寨”），素有 <strong>“千年盐都、康养胜地”</strong> 美誉。<br>
+        县域总面积2164平方公里，森林覆盖率超40%，坐拥贵清山、遮阳山两大自然奇观，是陇上生态明珠。
+      </p>
+    </section>
+
+    <!-- 2. 代表景点（卡片极简版） -->
+    <section id="scenic">
+      <h2 class="text-2xl font-bold mb-6 text-green-700">必游景点</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 贵清山 -->
+        <div class="bg-white rounded-lg shadow p-4">
+          <img src="https://picsum.photos/id/1032/600/400" alt="贵清山" class="w-full h-40 object-cover rounded mb-4">
+          <h3 class="text-lg font-bold text-green-700">贵清山</h3>
+          <p class="text-gray-600 text-sm">
+            国家4A级景区，以“奇峰、峡谷、云海”闻名，有“陇上小黄山”之称，盛夏平均气温20℃，是天然避暑地。
+          </p>
+        </div>
+        <!-- 遮阳山 -->
+        <div class="bg-white rounded-lg shadow p-4">
+          <img src="https://picsum.photos/id/1045/600/400" alt="遮阳山" class="w-full h-40 object-cover rounded mb-4">
+          <h3 class="text-lg font-bold text-green-700">遮阳山</h3>
+          <p class="text-gray-600 text-sm">
+            峡谷幽深，溶洞奇特，兼具“雄、奇、险、秀”，是探险与康养结合的秘境，秦始皇西巡曾在此驻跸。
+          </p>
+        </div>
+        <!-- 盐井古镇（补充） -->
+        <div class="bg-white rounded-lg shadow p-4">
+          <img src="https://picsum.photos/id/1050/600/400" alt="盐井古镇" class="w-full h-40 object-cover rounded mb-4">
+          <h3 class="text-lg font-bold text-green-700">盐井古镇</h3>
+          <p class="text-gray-600 text-sm">
+            千年盐文化发源地，古盐泉遗址仍存，明清建筑错落，是触摸漳县历史脉络的窗口。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 特色美食 -->
+    <section id="food">
+      <h2 class="text-2xl font-bold mb-6 text-green-700">舌尖漳县</h2>
+      <div class="space-y-4">
+        <div class="flex items-center gap-4">
+          <div class="w-24 h-24 bg-gray-200 rounded-lg flex items-center justify-center text-gray-400">
+            <i class="fa fa-cutlery text-3xl"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-orange-600">漳县手抓羊肉</h3>
+            <p class="text-gray-600 text-sm">
+              选用本地山羊，清水煮熟，佐以盐椒，肉质鲜嫩不膻，是待客上品。
+            </p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4">
+          <div class="w-24 h-24 bg-gray-200 rounded-lg flex items-center justify-center text-gray-400">
+            <i class="fa fa-coffee text-3xl"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-orange-600">热凉面</h3>
+            <p class="text-gray-600 text-sm">
+              凉面烫热，浇上肉酱、豆芽、韭菜，热辣鲜香，是漳县街头特色早餐。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 特色产业/标签 -->
+    <section id="feature">
+      <h2 class="text-2xl font-bold mb-6 text-green-700">漳县标签</h2>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bg-green-100 rounded-lg p-4 text-center">
+          <i class="fa fa-leaf text-3xl text-green-700 mb-2"></i>
+          <p class="text-sm font-semibold">中药材之乡</p>
+          <p class="text-xs text-gray-500">党参、当归产量居甘肃前列</p>
+        </div>
+        <div class="bg-green-100 rounded-lg p-4 text-center">
+          <i class="fa fa-tint text-3xl text-green-700 mb-2"></i>
+          <p class="text-sm font-semibold">天然氧吧</p>
+          <p class="text-xs text-gray-500">森林覆盖率42%，负氧离子富集</p>
+        </div>
+        <div class="bg-green-100 rounded-lg p-4 text-center">
+          <i class="fa fa-history text-3xl text-green-700 mb-2"></i>
+          <p class="text-sm font-semibold">千年盐都</p>
+          <p class="text-xs text-gray-500">秦代盐川寨，延续至今的制盐史</p>
+        </div>
+        <div class="bg-green-100 rounded-lg p-4 text-center">
+          <i class="fa fa-tree text-3xl text-green-700 mb-2"></i>
+          <p class="text-sm font-semibold">康养福地</p>
+          <p class="text-xs text-gray-500">贵清山/遮阳山生态康养旅游区</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚（极简） -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    <p class="text-sm">© 2025 定西漳县介绍 · 陇上明珠</p>
+  </footer>
+
+  <!-- 交互JS（仅处理菜单切换 + 平滑滚动） -->
+  <script>
+    // 移动端菜单切换
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      // 切换图标
+      const icon = menuBtn.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-times');
+    });
+
+    // 平滑滚动到锚点
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        // 移动端点击后关闭菜单
+        if (!mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          menuBtn.querySelector('i').classList.replace('fa-times', 'fa-bars');
+        }
+        // 滚动
+        const target = document.querySelector(this.getAttribute('href'));
+        target && target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
